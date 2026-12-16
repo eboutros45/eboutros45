@@ -309,7 +309,7 @@ def main():
         old.unlink()
     for name, t in THEMES.items():
         out = {
-            f"banner-{name}.svg": banner(t),
+            f"hero-{name}.svg": banner(t),
             f"toolkit-{name}.svg": toolkit(t),
             f"focus-{name}.svg": focus(t),
             f"footer-{name}.svg": footer(t),
